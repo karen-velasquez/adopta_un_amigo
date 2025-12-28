@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(flutter analyze:*)",
+      "Bash(flutter pub list:*)",
+      "Bash(if exist \"lib\\config\\supabase_config.dart\" del \"lib\\config\\supabase_config.dart\")",
+      "Bash(if exist \"lib\\services\\supabase_service.dart\" del \"lib\\services\\supabase_service.dart\")",
+      "Bash(if exist \"lib\\services\\supabase_auth_service.dart\" del \"lib\\services\\supabase_auth_service.dart\")",
+      "Bash(flutter pub get:*)",
+      "Bash(flutter doctor:*)",
+      "Bash(flutter devices:*)",
+      "Bash(flutter run:*)",
+      "Bash(cmd:*)",
+      "Bash(adb -s R52X307036V shell run-as com.example.adopta_un_amigo rm:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
